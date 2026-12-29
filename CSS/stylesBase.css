@@ -1,0 +1,161 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+/* No CSS, é obrigatório o uso de ponto-virgura
+     Prevalece o que vem depois. ex: se colocar um estilo no h1 e depois colocar outro, o segundo prevalece.*/
+/*h1 {
+        color: blueviolet;
+        background: yellow;
+    }
+
+    p {
+        color: blue;
+        font-size: 20px;
+        background: yellowgreen;
+    }
+
+    button {
+        background: green;
+        font-size: 50px;
+        border-width: 20px;
+        border-color: darkkhaki;
+    }*/
+
+/* 
+    class - serve para identificar varios elementos HTML para estilizar no CSS
+    id - serve para identificar um elemento HTML, ou seja, só pode usar um ID por vez na pagina.
+    */
+/*html {
+    font-size: 32px
+}
+
+
+.avo {
+    color: chocolate;
+    font-size: 80px;
+    /*background: rgb(255, 165, 150);
+}
+
+.pai {
+    color: deepskyblue;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+
+.filho {
+    background: darkorange;
+    font-size: 200%;
+}
+
+/* Unidades de medidas
+-> Absolutas:
+    - px (pixels)
+        1/100 de polegada / 0,254mm
+-> Relativas:
+    % calcula o tamanho relativo ao elemento pai
+    VW (view width) 1vw é 1% da largura da janela do navegador
+    VH (view height) 1vh é 1% da altura da janela do navegador
+    root emphemeral unit - unidade transitória
+    EM calcula o tamanho relativo ao elemento pai
+    REM calcula o tamanho relativo ao elemento raiz (html)*/
+
+/*.pai {
+    color: deepskyblue;
+    width: 100vw;
+    height: 100vh;
+    background: blue;
+    
+}
+
+
+.filho {
+    color: darkorange;
+    width: 50%;
+    height: 50%;
+    font-size: 4em;
+    background: black;
+}*/
+
+
+h8 {
+    color: red;
+    font-size: 64px;
+    font-weight: lighter;
+    font-family: "Montserrat", sans-serif;
+    /*font-style: italic;  Troca a fonte do texto 
+    word-spacing: 40px;  Aumenta o espaçamento entre as palavras
+    text-align: justify;  Altera o alinhamento do texto
+    text-transform: capitalize;  Altera a forma das letras 
+    text-decoration: underline;  Adiciona linhas nas frases 
+    text-shadow: 10px 20px 10px red;  Adiciona sombras nas frases*/
+    
+}
+
+p8 {
+    color: blue;
+    font-size: 32px;
+    /* font-weight: bolder; Deixa a letra mais fina ou mais grossa */
+    font-family: "Montserrat", sans-serif;
+    /*font-style: italic;
+    line-height: 1px; - Grossura da linha
+    letter-spacing: 5px; - Espaçamento em cada letra*/
+
+    
+}
+
+p6 {
+    width: 50px;
+    height: 50px;
+    background: #ff1493;
+    padding: 10px 70px 50px;
+    /*       12h 15-21h 18h         */
+    margin: 20px 50px 30px 40px;
+    /*      12h  15h  18h  21h      */
+    padding: 10px 70px;
+    /*      12-18h 15-21h          */
+}
+
+
+    /*box-sizing:border-box;*/
+    /*Content: Expande a caixa conforme vai adicionando elementos nela.
+    Border: Deixa a caixa no tamanho estipulado e as coisas vão se adequando dentro da caixa.
+    */
+/* Displays
+    -block: display padrão
+        -Ocupa 100% da largura do elemento pai
+        -Sempre ocupa toda a sua linha.
+        -Altura definida de acordo com o conteudo.
+        -Podemos definir height e width.
+        -Podemos definir valores de margin.
+    Inline: Vem como padrão a, span, b, i...
+        - Elementos em linha.
+        -Não permite alterar height e width.
+        -Não podemos definir valores de margin top e bottom.
+        -Ganha comportamento de uma palavra.
+    Inline-block:
+        -Elementos em linha, porem com caracteristicas do display block.
+        - Altura e largura podem ser alteradas.*/
+
+
+
+
+
+
+
+
+.box{
+    background: #ff1395;
+    height: 50px;
+    width: 50px;
+    margin: 10px;
+    display: inline-block;
+}
+
+.box-2{
+    background: #ffff00;
+}
+
+.box-3{
+    background: #0003ff;
+    color: #ffffff
+}

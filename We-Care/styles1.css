@@ -1,0 +1,132 @@
+* {
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    text-transform: uppercase;
+    margin: 44px 0px 144px 76px
+    
+}
+
+.link-header{
+    
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    color: #989D9C;
+    cursor: pointer;
+    display: inline-block;
+    margin-right: 23px;
+    
+}
+
+.button-header{
+    width: 130px;
+    height: 41px;
+    border-radius: 50px;
+    background: #665AE1;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 29px;
+    color: #FFFFFF;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.logo-image{
+    width: 568px;
+    height: 500px;
+    margin-left: 125px;
+    display: inline-block;
+    
+}
+section{
+    display: inline-block;
+    margin-left: 86px;
+}
+h1{
+    font-weight: 900;
+    font-size: 100px;
+    line-height: 122px;
+    color: #515151;
+    
+
+}
+h2{
+    font-weight: 500;
+    font-size: 58px;
+    line-height: 71px;
+    color: #515151;
+    
+
+}
+p{
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #848484;
+    width: 515px;
+    margin-bottom: 65px;
+    margin-top: 32px;
+}
+.button-section{
+    width: 239px;
+    height: 64px;
+    border-radius: 50px;
+    background: #ADFF00;
+    box-shadow: 0px 4px 4px #00000040;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 100%;
+    color: #000000;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+@media screen and (max-width: 900px){
+    body{
+        max-width: 390px;
+        max-height: 800px;
+    }
+    
+    .link-header, .button-header, p{
+        display: none;
+    }
+
+    .logo-image{
+        width: 90%;
+        height: auto;
+        position: static;
+        align-items: center;
+        
+    }
+
+    h1 {
+        height: auto;
+        font-size: 50px;
+        line-height: 100%;
+        text-align: center;
+        text-transform: uppercase;
+        margin: 24px 63px 0 64px;
+        display: block;
+        width: 263px;
+    }
+    
+    h2 {
+        height: auto;
+        font-size: 30px;
+        line-height: 100%;
+        text-align: center;
+        margin: 7px 73px 17px 73px;
+        display: block;
+
+    }
+
+    .button-section{
+        margin: 0 75px 133px 76px;
+    
+    }
+
+}
